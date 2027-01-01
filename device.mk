@@ -120,7 +120,6 @@ PRODUCT_PACKAGES += \
     libshim_cutils \
     libshim_log \
     libshim_signinfolistener \
-    libshim_teec \
     libshim_hwril 
 
 PRODUCT_COPY_FILES += \
@@ -158,7 +157,7 @@ PRODUCT_PACKAGES += \
 
 # Fingerprint
 PRODUCT_PACKAGES += \
-    android.hardware.biometrics.fingerprint@2.1-service.rio
+    android.hardware.biometrics.fingerprint@1.0-service.rio
 
 PRODUCT_COPY_FILES += \
     frameworks/native/data/etc/android.hardware.fingerprint.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.fingerprint.xml
@@ -180,6 +179,11 @@ PRODUCT_PACKAGES += \
 
 PRODUCT_COPY_FILES += \
     frameworks/native/data/etc/android.hardware.location.gps.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.location.gps.xml
+
+# Gatekeeper
+PRODUCT_PACKAGES += \
+    android.hardware.gatekeeper@1.0-impl \
+    android.hardware.gatekeeper@1.0-service
 
 # Init scripts
 PRODUCT_PACKAGES += \

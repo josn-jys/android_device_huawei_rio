@@ -177,15 +177,13 @@ TARGET_LD_SHIM_LIBS += \
     /system/vendor/lib64/libflp.so|libshims_flp.so \
     /system/vendor/lib64/libizat_core.so|libshims_get_process_name.so \
     /system/vendor/lib/libflp.so|libshims_flp.so \
-    /system/vendor/lib/libizat_core.so|libshims_get_process_name.so \
+    /system/vendor/lib/izat_core.so|libshims_get_process_name.so \
     /system/lib/libcutils.so|libshim_cutils.so \
     /system/lib64/libcutils.so|libshim_cutils.so \
     /system/vendor/lib/libdmd.so|libshim_log.so \
+    /system/vendor/lib64/hw/fingerprint.msm8916.so|libshim_log.so \
     /system/vendor/lib64/libdmd.so|libshim_log.so \
-    /vendor/lib64/libril-qc-qmi-1.so|libshim_hwril.so \
-    /system/vendor/bin/signinfolistener|libshim_signinfolistener.so \
-    /system/vendor/bin/hw/android.hardware.biometrics.fingerprint@2.1-service.rio|libshim_teec.so \
-    /system/vendor/lib64/lib_fpc_tac_shared.so|libshim_teec.so
+    /vendor/lib64/libril-qc-qmi-1.so|libshim_hwril.so 
 
 
 # TWRP

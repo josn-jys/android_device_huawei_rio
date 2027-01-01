@@ -29,15 +29,6 @@ LOCAL_VENDOR_MODULE := true
 include $(BUILD_SHARED_LIBRARY)
 
 include $(CLEAR_VARS)
-LOCAL_SRC_FILES := teec_login.c
-LOCAL_MODULE := libshim_teec
-LOCAL_MODULE_TAGS := optional
-LOCAL_VENDOR_MODULE := true
-LOCAL_MULTILIB := 64
-LOCAL_SHARED_LIBRARIES := libdl
-include $(BUILD_SHARED_LIBRARY)
-
-include $(CLEAR_VARS)
 LOCAL_SRC_FILES := hw_ril.c
 LOCAL_SHARED_LIBRARIES := libbinder
 LOCAL_MODULE := libshim_hwril

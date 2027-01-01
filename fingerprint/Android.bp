@@ -14,9 +14,9 @@
 // See the License for the specific language governing permissions and
 // limitations under the License.
 cc_binary {
-    name: "android.hardware.biometrics.fingerprint@2.1-service.rio",
+    name: "android.hardware.biometrics.fingerprint@1.0-service.rio",
     relative_install_path: "hw",
-    init_rc: ["android.hardware.biometrics.fingerprint@2.1-service.rio.rc"],
+    init_rc: ["android.hardware.biometrics.fingerprint@1.0-service.rio.rc"],
     srcs: ["service.cpp", "BiometricsFingerprint.cpp"],
     shared_libs: [
         "libutils",

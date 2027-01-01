@@ -1,9 +1,9 @@
 #Fingerprint
 /dev/fpc1020                                    u:object_r:fingerprint_device:s0
 /sys/devices/platform/fingerprint(/.*)?         u:object_r:sysfs_fingerprint:s0
-/(vendor|system/vendor)/bin/hw/android\.hardware\.biometrics\.fingerprint@2\.1-service\.rio  u:object_r:hal_fingerprint_default_exec:s0
+/(vendor|system/vendor)/bin/hw/android\.hardware\.biometrics\.fingerprint@1\.0-service\.rio  u:object_r:hal_fingerprint_default_exec:s0
+/system/vendor/bin/signinfolistener                        u:object_r:signinfolistener_exec:s0
 /(vendor|system/vendor)/bin/teecd                    u:object_r:tee_exec:s0
-/(vendor|system/vendor)/bin/signinfolistener         u:object_r:signinfolistener_exec:s0
 /data/fpc(/.*)?                                      u:object_r:fingerprintd_data_file:s0
 
 # Lights
